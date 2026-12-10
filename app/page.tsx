@@ -40,7 +40,7 @@ export default async function Home() {
         </nav>
 
         <a className="cart" href="#shop">
-          Your bag
+          Your shoes
         </a>
       </header>
 
