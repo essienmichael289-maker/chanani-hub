@@ -90,8 +90,8 @@ export default async function Home() {
           ))}
         </div>
 
-        {error ? (
-          <p>We couldn't load the collection. Please try again later.</p>
+       {error ? (
+  <p>Supabase error: {error.message}</p>
         ) : products && products.length > 0 ? (
           <div className="products">
             {products.map((product, i) => (
