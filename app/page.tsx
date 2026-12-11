@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 
 const categories = [
   "All footwear",
-  "Hee",
+  "Heels",
   "Shoes",
   "Slippers",
   "Sandals",
